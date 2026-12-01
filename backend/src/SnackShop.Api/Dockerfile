@@ -23,7 +23,7 @@ RUN dotnet ef migrations script --idempotent --no-build --configuration Release 
       --project backend/src/SnackShop.Infrastructure --startup-project backend/src/SnackShop.Api \
       -o /migrations.sql
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-alpine AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0-alpine AS runtime
 WORKDIR /app
 # The .NET base image already ships a non-root "app" user ($APP_UID).
 RUN apk add --no-cache icu-libs tzdata wget \
