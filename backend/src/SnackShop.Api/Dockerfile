@@ -1,6 +1,6 @@
 # Build context: repository root, so the shared .editorconfig (analyzer rules) applies exactly as in CI:
 #   docker build -f backend/src/SnackShop.Api/Dockerfile -t snackshop-api .
-FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0-alpine AS build
 WORKDIR /src
 
 COPY .editorconfig ./
